@@ -1,0 +1,32 @@
+@use './variable' as var;
+
+body {
+  font-family: var.$font-family-base;
+  font-size: 0.95rem;
+  color: var.$body-color;
+  background-color: var.$body-bg;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  color: var.$dark;
+}
+
+.form-label {
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.form-control {
+  background-color: var.$input-bg;
+  border-radius: var.$input-border-radius;
+  border: 1px solid var.$input-border-color;
+  padding: 0.5rem 0.75rem;
+  color: var.$dark;
+
+  &:focus {
+    border-color: var.$input-focus-border-color;
+    box-shadow: var.$input-focus-box-shadow;
+    outline: none;
+  }
+}

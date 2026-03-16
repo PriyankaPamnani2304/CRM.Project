@@ -1,0 +1,50 @@
+// Colors
+$primary: #3b82f6;     
+$secondary: #6b7280;   
+$success: #16a34a;     
+$danger: #dc2626;      
+$warning: #f59e0b;     
+$info: #0ea5e9;        
+$light: #f9fafb;       
+$dark: #111827;         
+
+// Body
+$body-bg: $light;
+$body-color: $dark;
+
+// Borders & radius
+$border-radius: 0.5rem;
+$border-radius-lg: 0.75rem;
+
+// Inputs
+$input-border-radius: 0.5rem;
+$input-border-color: #d1d5db;
+$input-focus-border-color: $primary;
+$input-focus-box-shadow: 0 0 0 0.15rem rgba(59, 130, 246, 0.15);
+$input-bg: #ffffff;
+
+// Buttons
+$btn-border-radius: 0.5rem;
+$btn-padding-y: 0.5rem;
+$btn-padding-x: 1rem;
+
+// Cards
+$card-bg: #ffffff;
+$card-border: #e5e7eb;
+$card-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+
+// Fonts
+$font-family-base: 'Inter', 'Segoe UI', sans-serif;
+$section-padding: 3rem 1rem;
+$card-padding: 2.5rem;
+$mb-1: 0.25rem;
+$mb-2: 0.5rem;
+$mb-3: 1rem;   // define this one
+$mb-4: 1.5rem;
+$mb-5: 3rem;
+$mt-0: 0;
+$mt-1: 0.25rem;
+$mt-2: 0.5rem;
+$mt-3: 1rem;
+$mt-4: 1.5rem;
+$mt-5: 3rem;

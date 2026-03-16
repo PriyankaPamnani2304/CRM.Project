@@ -1,0 +1,129 @@
+/* PAGE WRAPPER */
+.page-wrapper {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+/* CENTERED CONTAINER */
+.page-container {
+  width: 100%;
+  max-width: 900px;
+}
+
+/* PAGE TITLE */
+.page-title {
+  margin-bottom: 24px;
+  font-weight: 600;
+  font-size: 1.5rem;
+  color: #1e293b;
+}
+
+/* MAIN CARD */
+.page-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* SECTION BLOCK */
+.section {
+  margin-top: 25px;
+  padding: 15px;
+  background: #f5f5f5;
+  border-radius: 8px;
+}
+
+.section h3 {
+  font-size: 1.15rem;
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* DETAILS GRID */
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px 20px;
+  color: #555;
+}
+
+/* TABLE STANDARD */
+.page-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.page-table th,
+.page-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  font-size: 0.925rem;
+  color: #444;
+}
+
+.page-table th {
+  background: #f4f6f8;
+  font-weight: 600;
+}
+
+.page-table tr:hover {
+  background: #f1f5f9;
+}
+
+/* LOADING / EMPTY TEXT */
+.loading {
+  color: #666;
+  font-style: italic;
+}
+
+.empty {
+  color: #999;
+  font-style: italic;
+}
+
+/* BUTTON SECTION */
+.button-center {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* EMPTY STATE */
+.empty-state {
+  text-align: center;
+  margin-top: 40px;
+  color: #999;
+  font-style: italic;
+}
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* vertically aligns button with title */
+  margin-bottom: 20px;
+  gap: 10px; /* optional: small gap if needed */
+}
+
+/* Remove margin from h2 so it aligns perfectly */
+.page-header .page-title {
+  margin: 0; 
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Create button styling */
+.page-header .btn-primary {
+  height: 38px; /* match line-height of title */
+  padding: 0 16px;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

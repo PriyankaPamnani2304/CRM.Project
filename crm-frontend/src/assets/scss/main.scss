@@ -1,0 +1,24 @@
+@use './variable' as var;
+@use 'bootstrap/scss/bootstrap' as *;
+
+@use './spacing' as *;
+@use './typography' as *;
+@use './elevation' as *;
+@use './page' as *;
+.Vue-Toastification__container.top-right {
+  top: 75px !important;
+  right: 20px !important;
+}
+body {
+  font-family: var.$font-family-base;
+  background-color: var.$body-bg;
+  color: var.$body-color;
+  
+  min-height: 100vh;
+  background: linear-gradient(180deg, #eef2f7 0%, #f8fafc 100%);
+
+}
+
+a {
+  text-decoration: none;
+}
